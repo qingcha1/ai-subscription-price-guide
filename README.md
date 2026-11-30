@@ -13,6 +13,16 @@
 | [Claude 官方](https://claude.com/pricing) | 核对 Pro 和 Max 的套餐、周期与当地税费 |
 | [Google AI 官方](https://one.google.com/about/google-ai-plans/) | 查看 Google AI 的各档套餐和地区可用性 |
 
+## ChatGPT、Claude 和 Gemini 按渠道查价
+
+| 套餐 | 官方订阅渠道 | 第三方人民币报价 |
+| --- | --- | --- |
+| ChatGPT Plus | [OpenAI 官方说明](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · 网页标准价 US$20/月，应用商店以账号地区的结算页为准 | [订阅家商品页](https://dingyuejia.com/product/chatgpt-plus) · [按交付方式比较](https://dingyuejia.com/guides/chatgpt-plus-topup-price) |
+| Claude Pro | [Claude 官方定价](https://claude.com/pricing) · 检查月付、年付和当地税费 | [订阅家商品页](https://dingyuejia.com/product/claude-pro) · 按交付、库存和售后筛选 |
+| Google AI Pro | [Google One 官方方案](https://one.google.com/about/google-ai-plans/) · 核对地区、月付或年付及促销后的价格 | [月付报价](https://dingyuejia.com/product/gemini-advanced) · [年付报价](https://dingyuejia.com/product/gemini-pro-year) |
+
+订阅家每天运行公开报价核验，单条报价的成功核验时间以页面标注为准。当前价格区间仅采用有货、72 小时内成功核验的人民币报价。自动核验失败或超过期限时，以商家结算页和实际规格为准。清单中的入口顺序由订阅家编辑。
+
 ## 哪个渠道最便宜？
 
 先锁定同一套餐、相同有效期和同一种交付方式，再按付款页可核对的金额排序。首月促销、卡密、共享账号和本人账号代充各自比较。支付手续费、可用地区、实际库存、能否退款都会改变选择。
