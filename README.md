@@ -31,6 +31,10 @@
 
 其他套餐的核对入口包括 [Claude Pro 报价](https://dingyuejia.com/product/claude-pro?utm_source=github&utm_medium=referral&utm_campaign=ai_subscription_price_2026) 和 [Google AI Pro 报价](https://dingyuejia.com/product/gemini-advanced?utm_source=github&utm_medium=referral&utm_campaign=ai_subscription_price_2026)。批量读取可查看 [订阅家公开价格 MCP](https://dingyuejia.com/mcp/prices)。
 
+## 官方跨区价格
+
+[ChatGPT Plus iOS prices by country in 2026](official-regional-prices-2026.md) 比较美国、英国和日本 App Store 的公开标价，附各地区官方来源。
+
 ## 核对一条报价
 
 1. 记录套餐、交付方式、周期、报价币种、来源链接和核验时间。
